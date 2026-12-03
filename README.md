@@ -2,9 +2,9 @@
 
 此仓库用于存放 ChatGPT 自动化所需的脚本和配置。
 
-## 远眺（macOS）
+## 远眺（Gaze Away）
 
-远眺是一个 macOS 菜单栏护眼应用。适用于 Apple 芯片的 Mac，需 macOS 13 或更新版本。
+远眺是一款 macOS 菜单栏护眼应用。适用于 Apple 芯片的 Mac，需 macOS 13 或更新版本。
 
 - [下载应用和源码 ZIP](apps/yuantiao/远眺-macOS.zip?raw=true)
 - [浏览 Swift 源码](apps/yuantiao/源码)
